@@ -1,0 +1,12 @@
+{"config": {"steps": 2000,"batch": 32,"block": 128,"d_model": 128,"heads": 4,"layers": 4,"lr": 0.001,"pos": "learned","eval_every": 200,"tag": "main","seed": 1337},"params": 818048,"history": [
+{"step": 0,"train": 4.2294,"val": 4.2257},
+{"step": 200,"train": 2.4278,"val": 2.4364},
+{"step": 400,"train": 2.2116,"val": 2.2465},
+{"step": 600,"train": 2.0254,"val": 2.0856},
+{"step": 800,"train": 1.8631,"val": 1.9698},
+{"step": 1000,"train": 1.7627,"val": 1.9116},
+{"step": 1200,"train": 1.6998,"val": 1.8305},
+{"step": 1400,"train": 1.6594,"val": 1.8273},
+{"step": 1600,"train": 1.631,"val": 1.7906},
+{"step": 1800,"train": 1.6169,"val": 1.7892},
+{"step": 2000,"train": 1.6093,"val": 1.7736}],"train_seconds": 803.4}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="320" viewBox="0 0 560 320">
+<rect width="560" height="320" fill="#fff"/>
+<text x="280.0" y="20" text-anchor="middle" font-size="14" font-family="Arial, sans-serif" fill="#1A1A1A">ViT on 8x8 digits: attention heads x depth</text>
+<line x1="60" x2="540" y1="274.0" y2="274.0" stroke="#E6EAEC"/>
+<text x="54" y="278.0" text-anchor="end" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">0.7</text>
+<line x1="60" x2="540" y1="234.3" y2="234.3" stroke="#E6EAEC"/>
+<text x="54" y="238.3" text-anchor="end" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">0.75</text>
+<line x1="60" x2="540" y1="194.7" y2="194.7" stroke="#E6EAEC"/>
+<text x="54" y="198.7" text-anchor="end" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">0.8</text>
+<line x1="60" x2="540" y1="155.0" y2="155.0" stroke="#E6EAEC"/>
+<text x="54" y="159.0" text-anchor="end" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">0.85</text>
+<line x1="60" x2="540" y1="115.3" y2="115.3" stroke="#E6EAEC"/>
+<text x="54" y="119.3" text-anchor="end" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">0.9</text>
+<line x1="60" x2="540" y1="75.7" y2="75.7" stroke="#E6EAEC"/>
+<text x="54" y="79.7" text-anchor="end" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">0.95</text>
+<line x1="60" x2="540" y1="36.0" y2="36.0" stroke="#E6EAEC"/>
+<text x="54" y="40.0" text-anchor="end" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">1</text>
+<line x1="60" x2="540" y1="274" y2="274" stroke="#1A1A1A"/>
+<text x="300.0" y="312" text-anchor="middle" font-size="12" font-family="Arial, sans-serif" fill="#1A1A1A">Attention heads</text>
+<text transform="translate(16 155.0) rotate(-90)" text-anchor="middle" font-size="12" font-family="Arial, sans-serif" fill="#1A1A1A">Test accuracy</text>
+<text x="120.0" y="290" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">1</text>
+<rect x="72.0" y="247.6" width="29.4" height="26.4" fill="#C9D3D8"><title>1 heads, 1 layers: 0.733</title></rect>
+<rect x="104.0" y="131.2" width="29.4" height="142.8" fill="#7E97A3"><title>1 heads, 2 layers: 0.880</title></rect>
+<rect x="136.0" y="146.2" width="29.4" height="127.8" fill="#2F4F5F"><title>1 heads, 4 layers: 0.861</title></rect>
+<text x="240.0" y="290" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">2</text>
+<rect x="192.0" y="179.7" width="29.4" height="94.3" fill="#C9D3D8"><title>2 heads, 1 layers: 0.819</title></rect>
+<rect x="224.0" y="99.5" width="29.4" height="174.5" fill="#7E97A3"><title>2 heads, 2 layers: 0.920</title></rect>
+<rect x="256.0" y="141.8" width="29.4" height="132.2" fill="#2F4F5F"><title>2 heads, 4 layers: 0.867</title></rect>
+<text x="360.0" y="290" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">4</text>
+<rect x="312.0" y="118.8" width="29.4" height="155.2" fill="#C9D3D8"><title>4 heads, 1 layers: 0.896</title></rect>
+<rect x="344.0" y="98.6" width="29.4" height="175.4" fill="#7E97A3"><title>4 heads, 2 layers: 0.921</title></rect>
+<rect x="376.0" y="100.3" width="29.4" height="173.7" fill="#2F4F5F"><title>4 heads, 4 layers: 0.919</title></rect>
+<text x="480.0" y="290" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">8</text>
+<rect x="432.0" y="96.8" width="29.4" height="177.2" fill="#C9D3D8"><title>8 heads, 1 layers: 0.923</title></rect>
+<rect x="464.0" y="81.9" width="29.4" height="192.1" fill="#7E97A3"><title>8 heads, 2 layers: 0.942</title></rect>
+<rect x="496.0" y="104.8" width="29.4" height="169.2" fill="#2F4F5F"><title>8 heads, 4 layers: 0.913</title></rect>
+<rect x="70" y="40" width="14" height="12" fill="#C9D3D8"/>
+<text x="94" y="50" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">1 layer</text>
+<rect x="180" y="40" width="14" height="12" fill="#7E97A3"/>
+<text x="204" y="50" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">2 layers</text>
+<rect x="290" y="40" width="14" height="12" fill="#2F4F5F"/>
+<text x="314" y="50" font-size="11" font-family="Arial, sans-serif" fill="#1A1A1A">4 layers</text>
+</svg>

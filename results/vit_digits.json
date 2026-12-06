@@ -1,0 +1,13 @@
+{"main": {"heads": 4,"layers": 2,"d_model": 64,"test_accuracy": 0.9578,"params": 102218},"ablation": [
+{"heads": 1,"layers": 1,"mean_acc": 0.7333,"accs": [0.7533,0.7133]},
+{"heads": 1,"layers": 2,"mean_acc": 0.88,"accs": [0.8711,0.8889]},
+{"heads": 1,"layers": 4,"mean_acc": 0.8611,"accs": [0.88,0.8422]},
+{"heads": 2,"layers": 1,"mean_acc": 0.8189,"accs": [0.8111,0.8267]},
+{"heads": 2,"layers": 2,"mean_acc": 0.92,"accs": [0.9178,0.9222]},
+{"heads": 2,"layers": 4,"mean_acc": 0.8667,"accs": [0.86,0.8733]},
+{"heads": 4,"layers": 1,"mean_acc": 0.8956,"accs": [0.9133,0.8778]},
+{"heads": 4,"layers": 2,"mean_acc": 0.9211,"accs": [0.9156,0.9267]},
+{"heads": 4,"layers": 4,"mean_acc": 0.9189,"accs": [0.9156,0.9222]},
+{"heads": 8,"layers": 1,"mean_acc": 0.9233,"accs": [0.9356,0.9111]},
+{"heads": 8,"layers": 2,"mean_acc": 0.9422,"accs": [0.96,0.9244]},
+{"heads": 8,"layers": 4,"mean_acc": 0.9133,"accs": [0.9267,0.9]}]}
